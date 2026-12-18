@@ -32,14 +32,14 @@ for(const id of ids) {
   }
   report.push({id,related:related.length,links:links.length});
 }
-for(const id of ['insurance-2026','nhi-calculator']) {
+for(const id of ['insurance-2026','insurance-2027','nhi-calculator']) {
   if(!tools.has(id))failures.push('Required calculator missing: '+id);
 }
 const category=readFileSync('src/pages/knowledge/[category].astro','utf8');
 const index=readFileSync('src/pages/knowledge/index.astro','utf8');
 const entry=readFileSync('src/pages/entries/[slug].astro','utf8');
 for(const page of [category,index]){
-  for(const target of ['insurance-2026','nhi-calculator']){
+  for(const target of ['insurance-2026','insurance-2027','nhi-calculator']){
     if(!page.includes('/tools/'+target+'/'))failures.push('Knowledge page missing tool card: '+target);
   }
 }
