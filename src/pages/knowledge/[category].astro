@@ -31,19 +31,25 @@ const structuredData = [{
   <section class="section-spacer"><div class="wrap">{(entries.length > 0 || showCalculator) ? (
   <div class="entry-list">
     {showCalculator && <a class="entry-card guide-tool-entry" href={root + '/tools/insurance-2027/'}>
-      <span class="meta">2026 年正式資料 ・ 薪資即時試算</span>
+      <span class="meta">2027 年預算估算 ・ 薪資即時試算</span>
       <h3>2027 勞健保級距表與薪資試算</h3>
       <EntryCardQuestions entryId="tool-insurance-2027" />
       <span class="text-link">開啟試算與級距表 ↗</span>
     </a>}
+    {showCalculator && <a class="entry-card guide-tool-entry" href={root + '/tools/insurance-2026/'}>
+      <span class="meta">2026 年正式資料 ・ 薪資即時試算</span>
+      <h3>2026 勞健保級距表與薪資試算</h3>
+      <p>查詢 2026 年薪資、投保級距與雇主成本，供跨年度核對。</p>
+      <span class="text-link">開啟試算與級距表 ↗</span>
+    </a>}
     {showCalculator && <a class="entry-card guide-tool-entry" href={root + '/tools/nhi-calculator/'}>
-      <span class="meta">互動計算工具 ・ 民國115年適用</span>
+      <span class="meta">互動計算工具 ・ 2026、2027 年適用</span>
       <h3>二代健保補充保費計算機</h3>
       <EntryCardQuestions entryId="tool-nhi-calculator" />
       <span class="text-link">開啟計算機 ↗</span>
     </a>}
     {showCalculator && <a class="entry-card guide-tool-entry" href={root + '/tools/admin-skills-exam/'}>
-      <span class="meta">互動情境小考試 ・ 2026 年行政實務</span>
+      <span class="meta">互動情境小考試 ・ 2027 年兼職薪資門檻</span>
       <h3>行政技能小考試｜報到第一天</h3>
       <EntryCardQuestions entryId="tool-admin-skills-exam" />
       <p class="small" style="margin-top:8px">製作者：石竣旻</p>

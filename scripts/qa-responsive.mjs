@@ -8,7 +8,7 @@ const entryNames = (await readdir('src/content/entries'))
   .map(name => name.slice(0,-3));
 const routes = [
   '/', '/questions/', '/knowledge/', '/search/', '/learn/', '/feedback/',
-  '/about/', '/downloads/', '/tools/', '/tools/nhi-calculator/', '/tools/insurance-2026/', '/admin/feedback/',
+  '/about/', '/downloads/', '/tools/', '/tools/nhi-calculator/', '/tools/insurance-2026/', '/tools/insurance-2027/', '/admin/feedback/',
   '/knowledge/basics/', '/knowledge/organizations/', '/knowledge/plans/',
   '/knowledge/finance/', '/knowledge/people/', '/knowledge/tools/',
   ...entryNames.map(name => '/entries/'+name+'/')
@@ -100,7 +100,7 @@ try {
           if(await cta.count()!==1) failures.push('Labor-health entry must contain exactly one prominent calculator shortcut');
           else {
             const href=await cta.getAttribute('href');
-            if(!href?.endsWith('/tools/insurance-2026/'))
+            if(!href?.endsWith('/tools/insurance-2027/'))
               failures.push('Labor-health calculator shortcut points to wrong page: '+href);
             const intro=page.locator('.article.guide-article > h2').first();
             const order=await cta.evaluate((node)=>{
@@ -111,7 +111,7 @@ try {
             if(!await cta.isVisible()) failures.push('Calculator shortcut is not visible at '+width+'px');
           }
         }
-        if(route==='/tools/insurance-2026/' && [390,1440].includes(width)) {
+        if(['/tools/insurance-2026/','/tools/insurance-2027/'].includes(route) && [390,1440].includes(width)) {
           const rangeCell=page.locator('.wage-combined-table tbody tr:first-child td:nth-child(2)');
           const note=rangeCell.locator('.wage-range-first-note');
           if(!await note.count()) failures.push('First insurance grade explanatory line is missing');
@@ -126,17 +126,18 @@ try {
               failures.push('Salary range column is wider than neighboring grade ranges: '+geometry.width+'px');
           }
         }
-        if(width===390 && route==='/tools/insurance-2026/') {
+        if(width===390 && ['/tools/insurance-2026/','/tools/insurance-2027/'].includes(route)) {
+          const nextYear=route.includes('2027');
           const fullTable = page.locator('.wage-combined-table');
           const rows = fullTable.locator('tbody tr');
-          if((await fullTable.count())!==1 || (await rows.count())!==58)
-            failures.push('Insurance levels must appear in ONE table containing all 58 grades');
+          if((await fullTable.count())!==1 || (await rows.count())!==(nextYear?57:58))
+            failures.push('Insurance levels must appear in ONE table containing all grades for '+route+'');
           if(await page.locator('.wage-grade-details').count())
             failures.push('Split/collapsible insurance grade tables still exist');
           const salaryRow = page.locator('.wage-combined-table tr[data-insurance-grade="34800"]');
           if(await salaryRow.count()) {
             const totals = await salaryRow.locator('.wage-total-cell').allTextContents();
-            if(totals.join('|') !== '6,817|1,410')
+            if(totals.join('|') !== (nextYear?'6,939|1,445':'6,817|1,410'))
               failures.push('Unified insurance grade 34,800 totals mismatch: '+totals.join(' / '));
           }
           if(await page.locator('.wage-combined-table tr.wage-current-row').count()!==1)
@@ -144,8 +145,8 @@ try {
 
           const displayed=await page.locator('#out-employee-total').innerText();
           const employer=await page.locator('#out-employer-total').innerText();
-          if(displayed!=='1,410 元'||employer!=='6,817 元')
-            failures.push('2026 salary calculator 34k default mismatch: '+displayed+' / '+employer);
+          if(displayed!==(nextYear?'1,445 元':'1,410 元')||employer!==(nextYear?'6,939 元':'6,817 元'))
+            failures.push(route+' salary calculator 34k default mismatch: '+displayed+' / '+employer);
           await page.locator('#wage-monthly').fill('45801');
           const cap=await page.locator('#out-labor-grade').innerText();
           if(cap!=='45,800 元') failures.push('Labor insurance 45,800 upper bound failed: '+cap);
