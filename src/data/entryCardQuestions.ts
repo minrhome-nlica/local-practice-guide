@@ -108,7 +108,7 @@ export const entryCardQuestions: Record<string, readonly string[]> = {
     "至少要幾個人，才能成立有限責任合作社？",
     "社員工作做得比較多，可以分到比較多報酬與結餘嗎？"
   ],
-  "tool-insurance-2026": [
+  "tool-insurance-2027": [
     "我的月薪不在表格上，要怎麼找正確的投保級距？",
     "聘請一名員工，每月實際需要準備多少人事費用？"
   ],

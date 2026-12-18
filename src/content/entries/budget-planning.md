@@ -3,7 +3,7 @@ title: 經費編列
 summary: 第一次寫計畫，不知道工作坊、市集或展覽要編哪些錢？從工作項目拆解、經費依據與經常門／資本門，到勻支、流用及豐田街區藝術展案例，一步一步認識預算表。
 category: finance
 level: 實務
-updated: 2026-11-05
+updated: 2026-12-18
 status: 編輯稿
 related:
   - proposal-writing
@@ -24,7 +24,7 @@ tags:
 
 **經費表不是先把補助金額填滿，而是把想做的事情，轉換成可以估算、執行與核銷的支出。** 如果你還沒有概念，可以先從不同工作項目的需求開始對照。
 
-若計畫需要編列專職人員薪資，可先用[〈2026 勞健保級距表與薪資試算〉](/local-practice-guide/tools/insurance-2026/)估算勞保、健保、勞退及雇主成本，再依投保身分、行業職災費率和計畫規範調整。
+若計畫需要編列專職人員薪資，可先用[〈2027 勞健保級距表與薪資試算〉](/local-practice-guide/tools/insurance-2027/)估算勞保、健保、勞退及雇主成本，再依投保身分、行業職災費率和計畫規範調整。
 
 <div class="budget-route" aria-label="經費編列的四個步驟">
   <div><span>01</span><strong>確認工作</strong><small>要辦什麼、辦幾場、多少人</small></div>
@@ -76,7 +76,7 @@ tags:
 
 <div class="budget-rule-note">
   <strong>年度差異，別漏看</strong>
-  <p>以 2026 年 10 月資料為例，最低時薪為 <strong>196 元</strong>，2027 年起調整為 <strong>205 元</strong>。中央政府出席費原上限為每次 <strong>2,500 元</strong>，已公告自 2027 年 1 月 1 日起調整為 <strong>3,000 元</strong>。這些是特定法規及生效時間的例子；實際案件仍應確認主管機關、補助簡章及適用年度。</p>
+  <p>2027 年 1 月 1 日起，最低時薪為 <strong>205 元</strong>，最低月薪為 <strong>30,900 元</strong>。例如編列 8 小時一般工時的臨時工資，至少要抓 1,640 元，雇主應負擔的保費與勞退另計。跨年度計畫請分開編列，2026 年最低時薪為 196 元、月薪為 29,500 元。中央政府出席費原上限為每次 <strong>2,500 元</strong>，已公告自 2027 年 1 月 1 日起調整為 <strong>3,000 元</strong>。這些是特定法規及生效時間的例子；實際案件仍應確認主管機關、補助簡章及適用年度。</p>
   <p class="budget-source-links">參考：<a href="https://www.mol.gov.tw/1607/28162/28166/28180/70460/76761/76833/post" target="_blank" rel="noopener noreferrer">勞動部歷年最低工資</a>、<a href="https://law.dgbas.gov.tw/LawContent.aspx?id=FL000752" target="_blank" rel="noopener noreferrer">主計總處出席費及稿費支給要點</a>。</p>
 </div>
 
@@ -305,7 +305,7 @@ tags:
 3. **依該年度簡章檢查限制。** 案例中的臨時工資、餐費、雜支及可購置項目，都需要對照規定才能判斷是否符合。
 
 <div class="budget-rule-note">
-  <strong>這是一份歷史案例，不是 2026 年可直接送件的預算</strong>
+  <strong>這是一份歷史案例，不是當年度可直接送件的預算</strong>
   <p>這份 114 年案例的臨時工資原先以每小時 <strong>183 元</strong>試算，但這個金額不能當成當年度或現在適用的最低工資；正式編列前必須查核最新規定。另外，若簡章要求<strong>自籌款無條件進位至千元</strong>，依比例算出的 62,500 元就必須進位為 <strong>63,000 元</strong>。</p>
   <p>前面的 312,500 元是尚未進位的試算總額；如果自籌款須進位為 63,000 元，在補助款仍為 250,000 元的情況下，計畫總經費就會調整為 <strong>313,000 元</strong>。送件前也要重新檢查每筆費用是否符合申請年度的規定。</p>
   <p><strong>自籌款規定並非各地通用。</strong>上述自籌款比例與進位方式，是以<strong>花蓮縣文化局 114 年社造點徵選補助簡章</strong>為例；不同計畫、縣市及年度，可能有不同的自籌比例與計算規則，應以申請當年度的正式簡章為準。</p>

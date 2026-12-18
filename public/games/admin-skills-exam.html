@@ -601,7 +601,7 @@ body.big .fc-yes b{font-size:18px}
 <div id="tpop" hidden role="dialog" aria-live="polite"><b id="tpT"></b><p id="tpD"></p><div class="tp-f"><span>已收進筆記本的名詞小辭典</span><button type="button" class="tp-x" id="tpX">知道了</button></div></div>
 <script>
 /* ===== 年度設定：明年規定調整時只改這裡 ===== */
-const CFG = { year: 2026, rate: 0.0211, minWage: 29500, single: 20000, bonusX: 4, salaryTaxStart: 90501 };
+const CFG = { year: 2027, rate: 0.0211, minWage: 30900, single: 20000, bonusX: 4, salaryTaxStart: 90501 };
 const fee = n => Math.round(n * CFG.rate);
 const fmt = n => Number(n).toLocaleString('zh-TW');
 const GUIDE = '/local-practice-guide/entries/supplemental-premium/';
@@ -680,11 +680,11 @@ const LEVELS = [
         ],
         explain: '協會排課、提供教室教材、按鐘點計酬，屬 50 薪資所得（兼職）。',
         hints: ['課程是誰安排的？成本誰出？', '正式課程的授課鐘點費通常屬薪資所得（50），不能因為名稱叫「講座」就認定為 9B。（指南第五節）', '協會排課、按鐘點計酬 → 50。'] },
-      { type: 'number', note: 'n-pt', q: 'Ofad 的 30,000 元，要代扣多少補充保費？', answer: fee(30000),
-        errors: { 0: `兼職薪資的門檻是 ${CFG.year} 年基本工資 ${fmt(CFG.minWage)} 元，30,000 元已經達到了。`, [fee(30000 - CFG.minWage)]: '達到門檻後是整筆計算，不是只算超過門檻的部分。' },
-        fallback: '兼職薪資達門檻後，以整筆 × 2.11%，四捨五入到元。',
-        explain: `30,000 × 2.11% = ${fmt(fee(30000))} 元。所得稅另計：兼職薪資未達起扣標準 ${fmt(CFG.salaryTaxStart)} 元，免扣所得稅，所以 Ofad 實領 ${fmt(30000 - fee(30000))} 元。`,
-        hints: ['兼職薪資的門檻，跟表演費的 20,000 元一樣嗎？', `兼職薪資：單次給付達基本工資月額（${CFG.year} 年 ${fmt(CFG.minWage)} 元），以整筆 × 2.11%。（指南第四節）`, `30,000 ≥ ${fmt(CFG.minWage)} → 30,000 × 2.11% = ${fmt(fee(30000))} 元。`] },
+{ type: 'number', note: 'n-pt', q: '2027 年 Ofad 的 30,000 元，要代扣多少補充保費？', answer: 0,
+errors: { 633: '2026 年的門檻為 29,500 元。這筆在 2027 年給付，門檻已調高。' },
+fallback: '先比較單次給付與當年最低月薪。',
+explain: '30,000 元未達 30,900 元，個人免扣。這筆仍要列入協會當月薪資總額。',
+hints: ['這是兼職薪資。','2027 年最低月薪是 30,900 元。','未達門檻，填 0。'] },
       { type: 'choice', q: 'Sawmah 的 20,000 元呢？',
         options: [
           { t: '代扣 0 元', ok: true },
@@ -696,7 +696,7 @@ const LEVELS = [
       { type: 'choice', note: 'n-emp', q: '鐘點費付完了，還有什麼要注意？',
         options: [
           { t: '提醒人事主任：這兩筆屬於薪資所得，要計入協會當月薪資總額，檢查有沒有「雇主額外負擔」', ok: true },
-          { t: 'Ofad 的 30,000 元還要再扣一次 2.11%', why: '個人代扣只扣一次。協會自己要繳的部分由協會負擔，不能從老師的錢扣。' },
+{ t: 'Ofad 的 30,000 元要扣 2.11%', why: '這筆兼職薪資未達 30,900 元。' },
           { t: '沒有了，付完就結束', why: '代碼 50 的薪資所得，還會影響協會月底的「雇主額外負擔」結算。' }
         ],
         explain: '協會自己可能也要繳，月底由人事主任結算（之後開放的角色「人事主任阿德」）。但不代表每筆講師費都要繳兩次 2.11%。',
@@ -782,7 +782,7 @@ Object.assign(NOTES, {
   'i-three': { t: '耆老搭工寮的三種情況', d: '開發票的工作室 → 購買服務；依協會安排、協會出材料擔風險 → 可能是 50，計入單位薪資差額；獨立承接、自負盈虧 → 可能是 9A，不列入單位薪資差額。' },
   'i-9a':    { t: '9A 不進單位薪資差額', d: '9A 執行業務所得由付款方依門檻代扣個人的補充保費，不先扣業務成本，也不列入單位的薪資差額。' },
   'i-who':   { t: '問對單位', d: '所得分類有疑慮，向國稅局說明實際情境；扣費門檻、投保身分、免扣資格問健保署。' },
-  'f-twice': { t: '不是每筆都繳兩次 2.11%', d: '同樣 30,000 元的講師費，可能讓單位要繳、要代扣講師的、兩者都有，或兩者都沒有。先確認誰負擔 → 再確認所得性質 → 最後算金額。' }
+  'f-twice': { t: '不是每筆都繳兩次 2.11%', d: '不同金額及性質的講師費，可能讓單位要繳、要代扣講師的、兩者都有，或兩者都沒有。先確認誰負擔 → 再確認所得性質 → 最後算金額。' }
 });
 const NOTE_GROUPS = [
   ['出納篇', ['n-9a', 'n-thr', 'n-50', 'n-pt', 'n-emp', 'n-bonus', 'n-cum', 'n-rent', 'n-cost']],
@@ -888,7 +888,7 @@ const HR = [
       { type: 'choice', q: 'Ofad 跟 Sawmah 的鐘點費呢？',
         options: [
           { t: '兩筆都計入', ok: true },
-          { t: '只計入有被代扣的 Ofad', why: '要不要計入，看所得性質是不是 50，跟個人有沒有達到代扣門檻無關。' },
+          { t: '只計入金額較高的 Ofad', why: '要不要計入，看所得性質是不是 50，跟個人有沒有達到代扣門檻無關。' },
           { t: '都不計入，他們不是員工', why: '外聘講師的鐘點費屬薪資所得（50），也要計入單位當月薪資總額。' }
         ],
         explain: '兩筆都是 50 薪資所得，都要計入。',
@@ -917,7 +917,7 @@ const HR = [
         <tr><td>正差額</td><td class="r">${fmt(PAYROLL + 50000 - INSURED)}</td></tr>
         <tr><td>單位補充保費（協會負擔）</td><td class="r">${fmt(fee(PAYROLL + 50000 - INSURED))}</td></tr>
       </table></div>
-      <div class="remark">另：出納已代扣 Ofad 個人補充保費 ${fmt(fee(30000))} 元。</div>`,
+<div class="remark">兩位講師的單次兼職薪資都未達 30,900 元，個人免扣。</div>`,
     steps: [
       { type: 'choice', note: 'a-who', q: `協會的 ${fmt(fee(PAYROLL + 50000 - INSURED))} 元，可以從 Ofad 跟 Sawmah 的鐘點費扣回來嗎？`,
         options: [
@@ -926,13 +926,13 @@ const HR = [
         ],
         explain: '單位補充保費由投保單位自行負擔。',
         hints: ['這筆叫「雇主額外負擔」，誰負擔？', '此項補充保費不能從員工或講師原有報酬扣除。（指南第一節）', '選「不行」。'] },
-      { type: 'choice', q: `Ofad 已經被代扣 ${fmt(fee(30000))} 元，協會又為這個月繳補充保費，算重複扣 Ofad 嗎？`,
+{ type: 'choice', q: 'Ofad 不用代扣，協會還可能產生單位補充保費嗎？',
         options: [
-          { t: `不算。${fmt(fee(30000))} 元是 Ofad 個人負擔；協會那筆是依差額自行負擔，負擔者不同`, ok: true },
-          { t: `算，應該退還 Ofad ${fmt(fee(30000))} 元`, why: '兩種補充保費的負擔者不同：個人代扣由領取者負擔，單位補充保費由協會負擔。' }
+{ t: '可能，要看當月薪資總額與投保金額總額的差額', ok: true },
+{ t: '不可能，兩者一定同時發生', why: '個人看單次門檻，單位看整月差額。' }
         ],
-        explain: '一筆是個人負擔、一筆是單位負擔，並不是對 Ofad 扣兩次。',
-        hints: ['兩筆錢分別是誰出的？', '一般保險費、單位補充保費、個人補充保費，負擔者各不相同。（指南第六節）', '不算重複扣。'] },
+explain: '個人免扣的兼職薪資仍須列入單位薪資總額。',
+hints: ['兩種保費由誰負擔？','單位看整月差額。','選可能。'] },
       { type: 'choice', note: 'a-hire', q: 'Sawmah 下學期每週固定三天來協會上班，要怎麼處理？',
         options: [
           { t: '檢查是不是已經構成應投保的聘僱關係，不能只當兼職領款', ok: true },
@@ -1130,8 +1130,8 @@ const FINALE = [{
       options: [{ t: '50 薪資所得', ok: true }, { t: '9B 專題講演', why: '協會排課、按鐘點付費的系列課程，通常是 50。' }],
       explain: '版本 A 是 50。', hints: ['誰排課？怎麼計酬？', '正式課程鐘點費通常是 50。', '選 50。'] },
     { type: 'choice', tag: '小芸', q: '版本 A，要代扣講師個人的補充保費嗎？',
-      options: [{ t: `要，代扣 ${fmt(fee(30000))} 元`, ok: true }, { t: '不用', why: `兼職薪資單次達 ${fmt(CFG.minWage)} 元，且講師沒有在本會投保，要代扣。` }],
-      explain: `30,000 ≥ ${fmt(CFG.minWage)}，代扣 ${fmt(fee(30000))} 元。`, hints: ['兼職薪資的門檻？', `單次給付達 ${fmt(CFG.minWage)} 元。`, '選「要」。'] },
+options: [{ t: '要，代扣 633 元', why: '兼職薪資未達 30,900 元。' }, { t: '不用', ok: true }],
+explain: '2027 年單次兼職薪資 30,000 元未達 30,900 元。', hints: ['先確認所得類別。','比較最低月薪。','選不用。'] },
     { type: 'choice', tag: '阿德', q: '版本 A，協會這邊呢？',
       options: [
         { t: '計入當月薪資所得總額；協會要不要繳，看當月整體的差額', ok: true },
@@ -1698,7 +1698,7 @@ function renderPanel(focus) {
   const f = focus && document.getElementById(focus);
   if (f) f.focus(); else pin.querySelector('[data-act]')?.focus({ preventScroll: true });
 }
-const ABOUT = `內容改編自〈<a href="/local-practice-guide/entries/supplemental-premium/" target="_blank" rel="noopener">二代健保補充保費｜地方實踐指南</a>〉。遊戲數字依 2026 年（民國 115 年）規定，題目只計算補充保費，所得稅扣繳另在說明中補充；並假設受領人都是境內居住者、沒有免扣資格。實際辦理請以主管機關當年公告與個案規定為準。`;
+const ABOUT = `內容改編自〈<a href="/local-practice-guide/entries/supplemental-premium/" target="_blank" rel="noopener">二代健保補充保費｜地方實踐指南</a>〉。兼職薪資按 2027 年最低月薪 30,900 元判斷，所得稅另沿用 2026 年案例，題目只計算補充保費，所得稅扣繳另在說明中補充；並假設受領人都是境內居住者、沒有免扣資格。實際辦理請以主管機關當年公告與個案規定為準。`;
 const closeBtn = (t = '關閉') => `<button class="pbtn" data-act="close">${t}</button>`;
 function pTitle() {
   const back = S.met || Object.keys(S.prog).length;
@@ -2143,10 +2143,10 @@ const SAMPLES = [
     <h3>鐘點費印領清冊</h3>
     <div class="tbl-wrap"><table>
       <tr><th>講師</th><th>時數 × 鐘點</th><th>小計</th><th>在本會投保？</th><th>代扣補充保費</th></tr>
-      <tr><td>Ofad</td><td>15 × 2,000</td><td class="hl r">30,000<sup>①</sup></td><td class="hl">否<sup>②</sup></td><td class="r">633</td></tr>
+      <tr><td>Ofad</td><td>15 × 2,000</td><td class="hl r">30,000<sup>①</sup></td><td class="hl">否<sup>②</sup></td><td class="r">0</td></tr>
       <tr><td>Sawmah</td><td>10 × 2,000</td><td class="r">20,000</td><td>否</td><td class="hl r">0<sup>③</sup></td></tr>
     </table></div>
-    <ol class="callouts"><li>看「每一位、每一次」的金額，不要加總。</li><li>兼職薪資只扣沒在本單位投保的人。</li><li>20,000 元沒達基本工資 ${fmt(CFG.minWage)} 元，不扣。</li></ol>` },
+    <ol class="callouts"><li>看「每一位、每一次」的金額，不要加總。</li><li>兼職薪資只扣沒在本單位投保的人。</li><li>30,000 元和 20,000 元都沒達最低月薪 ${fmt(CFG.minWage)} 元，不扣。</li></ol>` },
   { t: '場地租金收據（51）', html: `
     <h3>場地租金收據</h3>
     <div class="tbl-wrap"><table>

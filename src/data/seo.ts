@@ -25,8 +25,8 @@ export const articleSearchMetadata: Record<string, {title: string; description: 
     description: '社區協會支付講師費、設計費與稿費時，如何區分9A、9B、50？整理2026年扣繳門檻、實領金額試算及付款單位申報。'
   },
   'labor-health-insurance': {
-    title: '勞健保怎麼算？2026級距、雇主負擔與實領薪資',
-    description: '以2026年勞健保級距及月薪34,000元為例，認識勞保、健保、勞退的員工自付與雇主負擔，以及月薪和實領薪資的差異。'
+    title: '勞健保怎麼算？2027級距、雇主負擔與實領薪資',
+    description: '以2027年勞健保級距及月薪34,000元為例，認識勞保、健保、勞退的員工自付與雇主負擔，以及月薪和實領薪資的差異。'
   },
   'legal-person-natural-person': {
     title: '法人與自然人差在哪？工作室、公司、協會責任比較',
@@ -57,8 +57,8 @@ export const articleSearchMetadata: Record<string, {title: string; description: 
     description: '申請政府補助前，先確認補助宗旨、申請資格、執行期程、撥款方式和經費規定，判斷補助案是否符合團隊的工作與需求。'
   },
   'supplemental-premium': {
-    title: '二代健保補充保費怎麼算？2026代扣與單位負擔',
-    description: '以社區講師費、表演費、稿費和工作費為例，說明二代健保補充保費的所得分類、個人代扣、投保單位負擔與2026年試算。'
+    title: '二代健保補充保費怎麼算？2027代扣與單位負擔',
+    description: '以社區講師費、表演費、稿費和工作費為例，說明二代健保補充保費的所得分類、個人代扣、投保單位負擔與2027年試算。'
   },
   'tender': {
     title: '政府標案怎麼投？履約標的、總包價法與投標文件',
