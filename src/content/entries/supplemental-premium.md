@@ -1,9 +1,9 @@
 ---
 title: 二代健保補充保費
-summary: 以社區講師費、表演費、稿費和部落耆老搭建工寮為例，完整說明雇主額外負擔、個人代扣補充保費、六類所得、50／9A／9B，以及 2026 年的扣費與試算方式。
+summary: 以社區講師費、表演費、稿費和部落耆老搭建工寮為例，完整說明雇主額外負擔、個人代扣補充保費、六類所得、50／9A／9B，以及 2027 年的扣費與試算方式。
 category: people
 level: 實務
-updated: 2026-11-05
+updated: 2026-12-18
 status: 編輯稿
 related:
   - labor-health-insurance
@@ -28,11 +28,11 @@ tags:
 
 過去，一般保險費主要由投保單位與個人依據投保金額分擔；但兼職所得、租金收入、股票股利等非經常性薪資收入，不一定直接反映在一般保險費中。自 2013 年二代健保實施後，符合規定的特定所得與收入，也需要計收補充保費。
 
-如果想先了解一般受僱員工每月的勞健保費用，可以使用[〈2026 勞健保級距表與薪資試算〉](/local-practice-guide/tools/insurance-2026/)；單次勞務給付的補充保費則可使用[〈二代健保補充保費計算機〉](/local-practice-guide/tools/nhi-calculator/)。
+如果想先了解一般受僱員工每月的勞健保費用，可以使用[〈2027 勞健保級距表與薪資試算〉](/local-practice-guide/tools/insurance-2027/)；單次勞務給付的補充保費則可使用[〈二代健保補充保費計算機〉](/local-practice-guide/tools/nhi-calculator/)。
 
 簡單來說，健保費分為「一般保險費」與「補充保險費」兩種。前者就是[〈勞健保〉](/local-practice-guide/entries/labor-health-insurance/)中說明的健保一般保費；後者則是我們接下來要談的重點，並可分為<strong>「雇主額外負擔」與「個人代扣補充保費」</strong>兩大類。
 
-這兩類都可能使用 <strong>2.11%</strong> 的費率，但負擔的人與計算方法並不一樣。以下以 <strong>2026 年（民國 115 年）</strong>的規定與地方工作常見情境為例。
+這兩類都可能使用 <strong>2.11%</strong> 的費率，但負擔的人與計算方法並不一樣。以下以 <strong>2027 年（民國 116 年）</strong>的最低工資月額及現行補充保費規定與地方工作常見情境為例。
 
 <div class="org-explainer-note"><strong>實用工具｜二代健保補充保費計算機</strong><p>已有一筆講師費、工作費或個人報酬要付款？可使用<a href="/local-practice-guide/tools/nhi-calculator/">〈二代健保補充保費計算機〉</a>，依付款對象、所得性質、健保身分及當月薪資差額，分別試算個人代扣與投保單位的補充保費。</p></div>
 
@@ -52,7 +52,7 @@ tags:
 
 假設 A 單位聘用了 <strong>5 位員工</strong>，每個人的月薪都是 <strong>34,000 元</strong>，那麼這個月固定支付的薪資總額，就是 <strong>170,000 元</strong>。
 
-不過，依照 [〈勞健保〉的 2026 年投保級距表](/local-practice-guide/entries/labor-health-insurance/)，每位月薪 34,000 元的員工，適用的健保投保金額是 <strong>34,800 元</strong>。所以這 5 位員工的<strong>當月健保投保金額總額</strong>，其實是 <strong>174,000 元</strong>。
+不過，依照 [〈勞健保〉的 2027 年投保級距試算表](/local-practice-guide/entries/labor-health-insurance/)，每位月薪 34,000 元的員工，適用的健保投保金額是 <strong>34,800 元</strong>。所以這 5 位員工的<strong>當月健保投保金額總額</strong>，其實是 <strong>174,000 元</strong>。
 
 <div class="premium-example-grid" aria-label="A單位五名員工月薪與健保投保金額對照">
   <div class="premium-example-metric">
@@ -63,11 +63,11 @@ tags:
   <div class="premium-example-metric">
     <span>五位員工的健保投保金額總額</span>
     <strong>34,800 × 5 ＝ 174,000 元</strong>
-    <small>每人依 2026 年級距申報 34,800 元</small>
+    <small>每人依 2027 年級距申報 34,800 元</small>
   </div>
 </div>
 
-<p class="premium-example-reference">不知道為什麼月薪 34,000 元，投保金額卻是 34,800 元？可以回頭查閱 <a href="/local-practice-guide/entries/labor-health-insurance/">〈勞健保〉的 2026 年投保級距表</a>。</p>
+<p class="premium-example-reference">不知道為什麼月薪 34,000 元，投保金額卻是 34,800 元？可以回頭查閱 <a href="/local-practice-guide/entries/labor-health-insurance/">〈勞健保〉的 2027 年投保級距試算表</a>。</p>
 
 除此之外，A 單位這個月又邀請老師幫員工上課、辦理工作坊。假設這些支出中的<strong>授課鐘點費與工作坊講師費，依法屬於薪資所得（代碼50）</strong>，合計 <strong>90,000 元</strong>，並且都在這個月支付。
 
@@ -139,7 +139,7 @@ tags:
 | 計費項目 | 定義說明 | 常見所得稅代號 |
 | --- | --- | --- |
 | <strong>全年累計超過當月投保金額 4 倍部分的獎金</strong> | 所屬單位給付未納入投保金額、且具有獎勵性質的年終、節金、紅利等；針對<strong>全年累計超過當月投保金額 4 倍的部分</strong>計費 | 50、79A、79B |
-| <strong>兼職薪資所得（達基本工資起扣）</strong> | 非所屬健保投保單位給付的薪資所得；2026 年一般以<strong>單次給付達 29,500 元</strong>為門檻 | 50、79A、79B |
+| <strong>兼職薪資所得（達基本工資起扣）</strong> | 非所屬健保投保單位給付的薪資所得；2027 年一般以<strong>單次給付達 30,900 元</strong>為門檻 | 50、79A、79B |
 | <strong>執行業務收入（2 萬元起扣）</strong> | 未納入投保金額的個人執行業務收入，原則上<strong>單次給付達 20,000 元</strong>即計費，不先扣掉業務成本 | 9A、9B |
 | <strong>股利所得（2 萬元起扣）</strong> | 公司給付個人的現金與股票股利；原則上單次達 20,000 元，雇主、自營業主及已計入投保金額的部分另有規則 | 54、71G 等 |
 | <strong>利息所得（2 萬元起扣）</strong> | 公債、公司債、存款及其他符合規定的利息收入，原則上單次達 20,000 元 | 5A、5B、5C、52、73G 等 |
@@ -174,7 +174,7 @@ tags:
 
 這裡要注意的，是「投保金額」，也就是員工依照適用的健保級距，申報的投保金額。它不一定等於每個月實際領到的薪水。
 
-例如，一個人的月薪是 <strong>34,000 元</strong>，依 [〈勞健保〉的 2026 年投保級距表](/local-practice-guide/entries/labor-health-insurance/)，投保金額是 <strong>34,800 元</strong>。所以四倍的門檻應該這樣算：
+例如，一個人的月薪是 <strong>34,000 元</strong>，依 [〈勞健保〉的 2027 年投保級距試算表](/local-practice-guide/entries/labor-health-insurance/)，投保金額是 <strong>34,800 元</strong>。所以四倍的門檻應該這樣算：
 
 <div class="insurance-formula">
   <span>獎金扣費門檻</span>
@@ -203,27 +203,27 @@ tags:
 
 相較於前面自己的員工領取年終獎金，這個項目則是單位支付報酬給<strong>沒有在本單位投保健保的人</strong>，而且給付依法屬於<strong>薪資所得（代碼50、79A、79B）</strong> 的情況。
 
-這裡的門檻是<strong>單次給付達到中央勞動主管機關公告的最低工資月額</strong>。以 2026 年為例，這個金額是 <strong>29,500 元</strong>。
+這裡的門檻是<strong>單次給付達到中央勞動主管機關公告的最低工資月額</strong>。2027 年 1 月 1 日起為 <strong>30,900 元</strong>。2026 年為 29,500 元，因此同樣一次給付 30,000 元，若無免扣情形，2026 年須代扣 633 元，2027 年則免扣。
 
 ### 我們用外聘講師來舉例
 
 假設年度綜所稅申報時，該講師的這筆授課費依法屬於<strong>薪資所得（代碼50）</strong>，而且他沒有在本單位投保健保：
 
-<strong>情境一：</strong> 講師 A 在 3 月來單位授課 <strong>15 小時</strong>，每小時 2,000 元，合計<strong>單次支付 30,000 元</strong>。由於達到 2026 年基本工資月額 <strong>29,500 元</strong>，在沒有適用免扣情形時，應代扣個人補充保費。
+<strong>情境一：</strong> 講師 A 在 3 月來單位授課 <strong>16 小時</strong>，每小時 2,000 元，合計<strong>單次支付 32,000 元</strong>。由於達到 2027 年基本工資月額 <strong>30,900 元</strong>，在沒有適用免扣情形時，應代扣個人補充保費。
 
-<strong>情境二：</strong> 講師 A 在 3 月來單位授課 <strong>10 小時</strong>，同樣每小時 2,000 元，合計<strong>單次支付 20,000 元</strong>。因為尚未達 29,500 元的門檻，在一般情況下，不需要代扣這一項個人補充保費。
+<strong>情境二：</strong> 講師 A 在 3 月來單位授課 <strong>15 小時</strong>，同樣每小時 2,000 元，合計<strong>單次支付 30,000 元</strong>。因為尚未達 30,900 元的門檻，在一般情況下，不需要代扣這一項個人補充保費。
 
 情境一的計算如下：
 
 <div class="insurance-formula">
   <span>單次兼職薪資所得 × 2.11%</span>
-  <strong>30,000 × 2.11% ＝ 633 元</strong>
-  <small>只計算這項保費、沒有其他扣款時，講師實領 30,000 − 633 ＝ 29,367 元。</small>
+  <strong>32,000 × 2.11% ＝ 675 元</strong>
+  <small>只計算這項保費、沒有其他扣款時，講師實領 32,000 − 675 ＝ 31,325 元。</small>
 </div>
 
 <strong>注意，是「單次給付」達到門檻，不是隨便把同月不同筆付款加在一起計算。</strong> 同時，如果勞務實際上已構成應由單位辦理健保投保的聘僱關係，也不能只當成兼職領款單來處理。
 
-這裡的 <strong>633 元是講師個人負擔</strong>。至於協會有沒有要額外繳一筆「單位補充保費」，仍要按第一節的每月薪資差額計算，兩件事應該分開看。
+這裡的 <strong>675 元是講師個人負擔</strong>。至於協會有沒有要額外繳一筆「單位補充保費」，仍要按第一節的每月薪資差額計算，兩件事應該分開看。
 
 ## 五、執行業務所得（代碼9A）與講演、稿費等收入（代碼9B）
 
@@ -331,7 +331,7 @@ tags:
 
 這三種情況做的都是同一件事：搭建工寮。但因為實際工作關係不同，所得與補充保費就可能不一樣。
 
-以第二種情況來說，單位付給耆老的 30,000 元，若依法認定為薪資所得（代碼50），<strong>除了可能要從耆老的收入代扣個人補充保費，單位還要把它放進當月薪資所得總額，重新檢查是否產生雇主額外負擔。</strong>
+以第二種情況來說，單位付給耆老的 30,000 元，若依法認定為薪資所得（代碼50），<strong>2027 年這筆給付未達兼職薪資扣費門檻，單位仍要把它放進當月薪資所得總額，重新檢查是否產生雇主額外負擔。</strong>
 
 如果是第三種情況，依法認定為執行業務所得（代碼9A），個人補充保費另依執行業務收入的扣費門檻與免扣資格判定；<strong>不能因為是給個人，就直接用薪資所得（代碼50）的單位差額公式。</strong>
 
@@ -351,13 +351,13 @@ tags:
 2. <strong>再弄清楚所得性質。</strong> 是薪資所得（代碼50）、執行業務所得（代碼9A），還是講演與稿費收入（代碼9B）？
 3. <strong>最後才計算金額。</strong> 單位要按月看薪資差額；個人則看六類所得、適用門檻與投保身分。
 
-因此，同樣是一筆 <strong>30,000 元的講師費</strong>，可能使單位在當月產生補充保費，也可能需要代扣講師本人的補充保費，<strong>但不代表所有講師費都一定要繳兩筆 2.11%</strong>。
+2027 年單次支付 <strong>30,000 元的講師費</strong>，若屬兼職薪資，未達個人扣費門檻，仍要列入單位薪資總額。若屬 9B 講演鐘點費，無免扣情形時則須代扣 633 元。<strong>但不代表所有講師費都一定要繳兩筆 2.11%</strong>。
 
 如果所得分類有疑慮，可以先向國稅局說明實際課程與勞務情境；扣費門檻、投保身分或免扣資格則可再詢問健保署。也記得留下計算紀錄、領款憑單、繳款證明與必要附件，後續才能與[〈怎麼核銷〉](/local-practice-guide/entries/reimbursement/)對照。
 
 <div class="insurance-source-note">
-  <strong>官方資料｜適用範圍：2026 年（民國 115 年）</strong>
-  <p>本文以社區協會與地方實踐的常見給付案例說明，補充保費率為 2.11%，2026 年最低工資月額為 29,500 元。不同健保身分、特定免扣資格及其他所得可能有例外；實際申報仍以主管機關規定為準。</p>
+  <strong>官方資料｜適用範圍：2027 年（民國 116 年）</strong>
+  <p>本文以社區協會與地方實踐的常見給付案例說明，補充保費率為 2.11%，2027 年最低工資月額為 30,900 元。不同健保身分、特定免扣資格及其他所得可能有例外；實際申報仍以主管機關規定為準。</p>
   <p>參考：<a href="https://www.nhi.gov.tw/ch/cp-4516-74b0f-2613-1.html" target="_blank" rel="noopener noreferrer">健保署｜補充保費計算與門檻</a>、<a href="https://www.nhi.gov.tw/ch/cp-2864-3afb2-3150-1.html" target="_blank" rel="noopener noreferrer">健保署｜投保單位按月計費</a>、<a href="https://www.nhi.gov.tw/ch/cp-2947-71ec6-3150-1.html" target="_blank" rel="noopener noreferrer">健保署｜保費四捨五入方式</a>、<a href="https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-q-and-a/national/individual-income-tax/taxation-scope/which-income/mMBJgxb" target="_blank" rel="noopener noreferrer">財政部｜講演與授課鐘點費差異</a>、<a href="https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-q-and-a/national/individual-income-tax/taxation-scope/which-income/kWraV93" target="_blank" rel="noopener noreferrer">財政部｜執行業務所得</a>。</p>
 </div>
 

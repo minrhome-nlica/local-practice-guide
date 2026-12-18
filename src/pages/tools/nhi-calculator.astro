@@ -3,13 +3,13 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import '../../styles/nhi-calculator.css';
 const root = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
-<BaseLayout title="二代健保補充保費計算機" description="2026年二代健保計算機：依付款人、收款人、所得性質、健保身分與金額，試算個人代扣與投保單位補充保費，並取得可複製的付款說明。">
+<BaseLayout title="二代健保補充保費計算機" description="2026、2027年二代健保計算機：依付款人、收款人、所得性質、健保身分與金額，試算個人代扣與投保單位補充保費，並取得可複製的付款說明。">
   <section class="page-hero nhi-hero"><div class="wrap">
     <div class="breadcrumbs"><a href={root + '/'}>首頁</a> / <a href={root + '/knowledge/'}>知識百科</a> / <a href={root + '/knowledge/tools/'}>工作工具與技能</a> / 二代健保補充保費計算機</div>
     <span class="eyebrow">TOOLS / PAYMENT & INSURANCE</span>
     <h1 class="page-title">二代健保補充保費<span class="nhi-title-tail">計算機</span></h1>
     <p>輸入實際付款情況，分別判斷「要不要代扣領款人的補充保費」與「付款單位是否另外負擔補充保費」，並產出可複製的說明。</p>
-    <div class="nhi-version"><strong>2026年（民國115年）</strong><span>補充保費率 2.11%</span><span>兼職薪資門檻 29,500元</span><span>9A／9B門檻 20,000元</span></div>
+    <div class="nhi-version"><label>給付年度 <select id="nhi-year"><option value="2026">2026 年</option><option value="2027">2027 年</option></select></label><span>補充保費率 2.11%</span><span>兼職薪資門檻 <b data-minimum>29,500元</b></span><span>9A／9B門檻 20,000元</span></div>
   </div></section>
   <section class="nhi-body-section"><div class="wrap nhi-layout">
     <div class="nhi-main">
@@ -123,11 +123,11 @@ const root = import.meta.env.BASE_URL.replace(/\/$/, '');
       </section>
     </div>
     <aside class="nhi-side">
-      <div class="nhi-side-card"><h2>先記住三個門檻</h2><div><span>個人9A、9B</span><strong>20,000元</strong><small>一般每次達此金額計收</small></div><div><span>兼職薪資50</span><strong>29,500元</strong><small>2026年每次給付門檻</small></div><div><span>補充保費率</span><strong>2.11%</strong><small>單次一般計費上限1,000萬元</small></div></div>
+      <div class="nhi-side-card"><h2>先記住三個門檻</h2><div><span>個人9A、9B</span><strong>20,000元</strong><small>一般每次達此金額計收</small></div><div><span>兼職薪資50</span><strong><b data-minimum>29,500元</b></strong><small>依所選年度每次給付門檻</small></div><div><span>補充保費率</span><strong>2.11%</strong><small>單次一般計費上限1,000萬元</small></div></div>
       <div class="nhi-side-card"><h2>容易弄錯的地方</h2><p><strong>上課不等於演講。</strong>有課表的訓練班鐘點費一般為50；專題講演可能為9B。</p><p><strong>表演不等於稿費。</strong>獨立表演者常屬9A，受僱演出可能屬50。</p><p><strong>組織已立案，不等於免扣。</strong>扣費義務與成立健保投保單位是不同的判斷。</p><p><strong>領款人有例外身分。</strong>職業工會本人、低收入戶、以執行業務所得投保等，可能免扣。</p></div>
       <div class="nhi-side-card"><h2>相關文章</h2><p><a href={root + '/entries/supplemental-premium/'}>二代健保補充保費完整說明 ↗</a></p><p><a href={root + '/entries/income-withholding/'}>預扣所得稅：9A、9B、50 ↗</a></p><p><a href={root + '/entries/labor-health-insurance/'}>勞健保投保級距 ↗</a></p></div>
     </aside>
   </div></section>
-  <section class="nhi-references"><div class="wrap"><h2>計算依據與適用範圍</h2><p>本工具以<strong>2026年11月核對的115年度規定</strong>作示範。它不是國稅局所得分類認定，也不取代健保署扣費資格查核。不同健保身分、扣費義務人、受僱關係、拆分給付、居留資格或已納入一般保費等情形，必須按實際資料處理。</p><p>資料來源：<a href="https://www.nhi.gov.tw/ch/cp-4516-74b0f-2613-1.html" target="_blank" rel="noopener noreferrer">健保署｜補充保險費公式</a>、<a href="https://www.nhi.gov.tw/ch/cp-2880-f3b2d-3150-1.html" target="_blank" rel="noopener noreferrer">健保署｜扣費義務人</a>、<a href="https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-q-and-a/national/individual-income-tax/taxation-scope/which-income/mMBJgxb" target="_blank" rel="noopener noreferrer">財政部｜授課與講演</a>、<a href="https://www.mol.gov.tw/1607/28162/28166/28180/70460/76761/76833/post" target="_blank" rel="noopener noreferrer">勞動部｜歷年最低工資</a>。</p><p class="nhi-foot-hint">本計算機只試算二代健保補充保費，不包括個人綜合所得稅預扣、一般健保費、勞保與勞退。下一年度最低工資及其他規定有變動時，必須更新計算門檻。</p></div></section>
-  <script is:inline src={root + '/scripts/nhi-calculator.js'} defer></script>
+  <section class="nhi-references"><div class="wrap"><h2>計算依據與適用範圍</h2><p>本工具以<strong>給付年度最低月薪與現行補充保費規定</strong>作示範。它不是國稅局所得分類認定，也不取代健保署扣費資格查核。不同健保身分、扣費義務人、受僱關係、拆分給付、居留資格或已納入一般保費等情形，必須按實際資料處理。</p><p>資料來源：<a href="https://www.nhi.gov.tw/ch/cp-4516-74b0f-2613-1.html" target="_blank" rel="noopener noreferrer">健保署｜補充保險費公式</a>、<a href="https://www.nhi.gov.tw/ch/cp-2880-f3b2d-3150-1.html" target="_blank" rel="noopener noreferrer">健保署｜扣費義務人</a>、<a href="https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-q-and-a/national/individual-income-tax/taxation-scope/which-income/mMBJgxb" target="_blank" rel="noopener noreferrer">財政部｜授課與講演</a>、<a href="https://www.mol.gov.tw/1607/28162/28166/28180/70460/76761/76833/post" target="_blank" rel="noopener noreferrer">勞動部｜歷年最低工資</a>。</p><p class="nhi-foot-hint">本計算機只試算二代健保補充保費，不包括個人綜合所得稅預扣、一般健保費、勞保與勞退。下一年度最低工資及其他規定有變動時，必須更新計算門檻。</p></div></section>
+  <script is:inline src={root + '/scripts/nhi-calculator.js?v=20261218'} defer></script>
 </BaseLayout>

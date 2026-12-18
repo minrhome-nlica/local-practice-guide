@@ -1,4 +1,4 @@
-/* 二代健保補充保費計算機，2026年（115年）。
+/* 二代健保補充保費計算機，2026、2027年。
    所有計算皆在使用者裝置執行，不傳送個人資料。 */
 (function () {
   "use strict";
@@ -7,6 +7,17 @@
   var RATE = .0211, MIN = 29500, PROFESSIONAL = 20000, CAP = 10000000;
   var $ = function (id) { return document.getElementById(id); };
   var fmt = function (number) { return Math.round(number).toLocaleString("zh-TW") + "元"; };
+  var yearField = $("nhi-year"), year;
+  function applyYear() {
+    year = yearField.value;
+    MIN = year === "2027" ? 30900 : 29500;
+    document.querySelectorAll("[data-minimum]").forEach(function(node){node.textContent = fmt(MIN);});
+    $("nhi-result").hidden = true;
+    $("nhi-copy-status").textContent = "";
+  }
+  yearField.value = new Date().toLocaleDateString("en-US",{year:"numeric",timeZone:"Asia/Taipei"}) === "2026" ? "2026" : "2027";
+  yearField.addEventListener("change",applyYear);
+  applyYear();
   var positiveNumber = function (id) {
     var v = $(id).value.trim().replace(/,/g, "");
     return v === "" ? null : (Number.isFinite(Number(v)) && Number(v) >= 0 && Number.isSafeInteger(Number(v)) ? Number(v) : null);
@@ -137,10 +148,10 @@
         factors.push("領款人如為健保第二類職業工會被保險人本人，其薪資收入依規定免扣個人補充保費；須核實有效在保證明。");
       } else if (amount < MIN) {
         person = 0; personNote = "未達兼職薪資門檻";
-        factors.push("此筆屬非所屬健保投保單位給付的薪資所得50，" + fmt(amount) + "未達2026年每次" + fmt(MIN) + "的兼職薪資扣費門檻，不必代扣。");
+        factors.push("此筆屬非所屬健保投保單位給付的薪資所得50，" + fmt(amount) + "未達"+year+"年每次" + fmt(MIN) + "的兼職薪資扣費門檻，不必代扣。");
       } else {
         person = Math.round(cap * RATE); personNote = "兼職薪資應代扣";
-        factors.push("本筆屬非所屬健保投保單位給付的薪資所得50，達2026年單次" + fmt(MIN) + "門檻；計算：" + fmt(cap) + " × 2.11%＝" + fmt(person) + "。");
+        factors.push("本筆屬非所屬健保投保單位給付的薪資所得50，達"+year+"年單次" + fmt(MIN) + "門檻；計算：" + fmt(cap) + " × 2.11%＝" + fmt(person) + "。");
       }
     } else if (["9A","9B","51","5A","54"].includes(code)) {
       var isBusinessIncome = code === "9A" || code === "9B";
@@ -159,7 +170,7 @@
         factors.push("特定雇主或自營業主的股利已計入一般保費投保金額時，可能適用股利補充保費的免扣或調整，不能直接計算。");
       } else if (insurance === "disadvantaged" && amount < MIN) {
         person = 0; personNote = "弱勢身分的特殊門檻";
-        factors.push("本例假設有符合規定的中低收入、特殊境遇等有效證明，且" + title + "單次" + fmt(amount) + "未達2026年最低工資" + fmt(MIN) + "，可適用免扣。");
+        factors.push("本例假設有符合規定的中低收入、特殊境遇等有效證明，且" + title + "單次" + fmt(amount) + "未達"+year+"年最低工資" + fmt(MIN) + "，可適用免扣。");
       } else if (amount < PROFESSIONAL) {
         person = 0; personNote = "未達每次2萬元門檻";
         factors.push(title + "單次給付" + fmt(amount) + "，未達一般" + fmt(PROFESSIONAL) + "門檻，因此不必代扣。");
@@ -212,7 +223,7 @@
     factors.forEach(function (line) { var li = document.createElement("li"); li.textContent = line; list.append(li); });
     $("nhi-reasons").replaceChildren(list);
     var explanation = [
-      "【二代健保補充保費給付試算說明｜2026年】",
+      "【二代健保補充保費給付試算說明｜"+year+"年】",
       "本筆費用：" + name + "；給付總額：" + fmt(amount) + "。",
       "所得判斷：" + (code === "business" ? "支付營業人／團體" : code === "none" ? "核實報支，非所得" : code === "unknown" ? "尚待確認所得性質" : "所得代碼" + code) + "。",
       "個人補充保費：" + (person === null ? "待確認資格與分類" : fmt(person) + (person ? "，由付款者依法代扣並繳交健保署" : "，依本例條件無須代扣")) + "。",
